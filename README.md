@@ -1,4 +1,4 @@
-
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=alexjann0.alexjann0" />
 ### 🚀 Featured Project:
 
 <a href="https://tikpatch.xyz" target="_blank" rel="noopener noreferrer">
