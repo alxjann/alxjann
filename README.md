@@ -1,7 +1,10 @@
 
 ### 🚀 Featured Project:
 
-<a href="https://tikpatch.xyz"><img src="public/projects/tikpatch/card.png" width="100%" alt="Out now: TikPatch. Post in full quality. Skip the compression. 1500+ users signed in" /></a>
+<a href="https://tikpatch.xyz" target="_blank" rel="noopener noreferrer">
+  <img src="public/projects/tikpatch/card.png" width="100%" alt="Out now: TikPatch. Post in full quality. Skip the compression. 1500+ users signed in" />
+</a>
+
 
 ### 💻 Language and Tools:
 
